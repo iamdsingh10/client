@@ -1,0 +1,64 @@
+.why-us {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #141414 0%, #0a0a0a 100%);
+  position: relative;
+}
+
+.why-us-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.why-us .section-eyebrow {
+  color: #d4af37;
+}
+
+.why-us .section-title {
+  background: linear-gradient(135deg, #f5f5f5 0%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+
+.why-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  padding: 2.5rem 1.8rem;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.why-card:hover {
+  background: rgba(212, 175, 55, 0.05);
+  border-color: rgba(212, 175, 55, 0.4);
+  transform: translateY(-6px);
+}
+
+.why-star {
+  font-size: 1.8rem;
+  color: #d4af37;
+  margin-bottom: 1rem;
+}
+
+.why-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #f5f5f5;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.why-description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #a8a8a8;
+  font-weight: 300;
+}
